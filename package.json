@@ -1,0 +1,8 @@
+{
+  "name": "one-crew-one-mission",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "netlify dev", "test": "node --test" },
+  "dependencies": { "resend": "^4.0.0" },
+  "devDependencies": { "netlify-cli": "^17.0.0" }
+}
